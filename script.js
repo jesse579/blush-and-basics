@@ -32,7 +32,7 @@ const FAQ = [
   ["How do I confirm product availability?","Every WhatsApp order asks the seller to confirm availability first."]
 ];
 const TRUST = [["Comfort First","Everyday essentials designed for comfort."],["Quality Materials","Products selected for quality and durability."],["Affordable Prices","Stylish options for different budgets."],["Personal Service","Friendly assistance with orders through WhatsApp."]];
-const REVIEWS = [["Sample customer A.","Sample review text: replace with real feedback.",5],["Sample customer B.","Sample review text: replace with real feedback.",5],["Sample customer C.","Sample review text: replace with real feedback.",4]];
+const REVIEWS = [["Jesse Ngahu, Ongata Rongai","The quality is amazing, and everything feels so comfortable. Definitely ordering again!",5],["Naomi W.","Just what I needed! Comfortable, beautiful and exactly what I expected.",5],["Sample customer C.","Sample review text: replace with real feedback.",4]];
 /* ===== END EDIT SECTION ===== */
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
