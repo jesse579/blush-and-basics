@@ -23,12 +23,12 @@ const W = ["32B","34B","36B","38B"], L = ["S","M","L","XL"], S = ["One size"];
 // DEMO DATA: change names, prices (KSh), sizes, colors, tags. "old" = original price for sale items.
 let PRODUCTS = [];
 const FAQ = [
-  ["How do I place an order?","Add items to your bag and tap Order via WhatsApp. The seller replies to confirm. (Owner: confirm this process.)"],
-  ["How do I choose my size?","Pick a size on each product. Message us if you need help. (Owner: add a size guide.)"],
+  ["How do I place an order?","Add items to your bag and tap Order via WhatsApp. The seller replies to confirm."],
+  ["How do I choose my size?","Pick a size on each product. Message us if you need help."],
   ["Can I order directly through WhatsApp?","Yes. Use Buy on WhatsApp on any product, or send your bag."],
-  ["Which payment methods do you accept?","Owner to confirm, for example M-Pesa or cash on delivery."],
-  ["Do you offer delivery?","Owner to confirm areas and charges. We ask for delivery charges in every order message."],
-  ["Can I exchange an item?","Owner to confirm the exchange policy."],
+  ["Which payment methods do you accept?","M-Pesa or cash on delivery."],
+  ["Do you offer delivery?","We ask for delivery charges in every order message."],
+  ["Can I exchange an item?","Customers first confirms product, and then proceed to pay."],
   ["How do I confirm product availability?","Every WhatsApp order asks the seller to confirm availability first."]
 ];
 const TRUST = [["Comfort First","Everyday essentials designed for comfort."],["Quality Materials","Products selected for quality and durability."],["Affordable Prices","Stylish options for different budgets."],["Personal Service","Friendly assistance with orders through WhatsApp."]];
