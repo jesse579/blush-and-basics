@@ -32,7 +32,7 @@ const FAQ = [
   ["How do I confirm product availability?","Every WhatsApp order asks the seller to confirm availability first."]
 ];
 const TRUST = [["Comfort First","Everyday essentials designed for comfort."],["Quality Materials","Products selected for quality and durability."],["Affordable Prices","Stylish options for different budgets."],["Personal Service","Friendly assistance with orders through WhatsApp."]];
-const REVIEWS = [["Jesse Ngahu, Ongata Rongai","The quality is amazing, and everything feels so comfortable. Definitely ordering again!",5],["Naomi W.","Just what I needed! Comfortable, beautiful and exactly what I expected.",5],["Sample customer C.","Sample review text: replace with real feedback.",4]];
+const REVIEWS = [["Jesse Ngahu, Ongata Rongai","The quality is amazing, and everything feels so comfortable. Definitely ordering again!",5],["Naomi W., Nairobi","Just what I needed! Comfortable, beautiful and exactly what I expected.",5],["Fatuma M., Mombasa","Kwa kweli CozyMax mnajua kuchagua bidhaa bora. Bei ni rafiki na ubora unajieleza wenyewe",4], ["Judy N., Westlands", "Kuagiza ilikuwa rahisi sana, na huduma kwa wateja ilikuwa nzuri. Nimependa sana!"]];
 /* ===== END EDIT SECTION ===== */
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
