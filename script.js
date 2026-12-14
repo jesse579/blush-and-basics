@@ -23,7 +23,7 @@ const W = ["32B","34B","36B","38B"], L = ["S","M","L","XL"], S = ["One size"];
 // DEMO DATA: change names, prices (KSh), sizes, colors, tags. "old" = original price for sale items.
 let PRODUCTS = [];
 const FAQ = [
-  ["How do I place an order?","Add items to your bag and tap Order via WhatsApp. The seller replies to confirm."],
+  ["How do I place an Order?","Add items to your bag and tap Order via WhatsApp. The seller replies to confirm."],
   ["How do I choose my size?","Pick a size on each product. Message us if you need help."],
   ["Can I order directly through WhatsApp?","Yes. Use Buy on WhatsApp on any product, or send your bag."],
   ["Which payment methods do you accept?","M-Pesa or cash on delivery."],
